@@ -86,7 +86,6 @@ git --version
    python manage.py createsuperuser
    ```
    - Follow the prompts to set up a username, email, and password.
-   - Once created, you can log in through the login page at [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin) to access administrative functionalities.
 
 9. **Run the development server:**
    ```bash
