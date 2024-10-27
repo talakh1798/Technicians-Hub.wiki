@@ -1,5 +1,19 @@
 To get started with the Technicians Hub project, follow these steps:
 
+## Prerequisites
+
+Before starting, ensure you have the following installed on your system:
+
+- **Python 3.9.7**: Download from [python.org](https://www.python.org/downloads/)
+- **Git**: Download from [git-scm.com](https://git-scm.com/)
+
+You can verify Python and Git installations by running:
+```bash
+python --version
+git --version
+
+## Installation Steps
+
 1. **Clone the repository:**
 
    ```bash
