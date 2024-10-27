@@ -8,9 +8,9 @@ Before starting, ensure you have the following installed on your system:
 - **Git**: Download from [git-scm.com](https://git-scm.com/)
 
 You can verify Python and Git installations by running:
-   ```bash
-   python --version
-   git --version
+    ```bash
+    python --version
+    git --version
 
 
 ## Installation Steps
