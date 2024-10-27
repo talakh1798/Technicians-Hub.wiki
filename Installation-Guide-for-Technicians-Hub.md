@@ -70,7 +70,10 @@ git --version
           }
         }
         ```
-      - **Note**: Ensure your MySQL server is running, and you have the correct credentials (`your_mysql_username` and `your_mysql_password`) to access the database. The database name (`technicianshub`) can be changed, but make sure it matches the name you set in your `settings.py`.
+      - **Note**: 
+          - Ensure your MySQL server is running, and you have the correct credentials (`your_mysql_username` and `your_mysql_password`) to access the 
+            database.
+          - The database name (`technicianshub`) can be changed, but make sure it matches the name you set in your `settings.py`.
 
 7. **Run migrations to set up the database:**
    ```bash
