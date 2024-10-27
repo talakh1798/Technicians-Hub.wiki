@@ -1,5 +1,3 @@
-# Technicians Hub Installation Guide
-
 To get started with the Technicians Hub project, follow these steps:
 
 ## Prerequisites
