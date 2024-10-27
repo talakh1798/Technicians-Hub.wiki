@@ -95,11 +95,11 @@ git --version
 
 10. **Open your browser and navigate to:**
     ```
-    http://127.0.0.1:8000/
+    [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
     ```
     - You can log in as the superuser through the Django admin page at:
       ```
-      http://127.0.0.1:8000/admin
+      [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
       ```
 
 
